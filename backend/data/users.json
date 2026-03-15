@@ -1,0 +1,40 @@
+[
+  {
+    "id": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "name": "yazhini",
+    "email": "yazhinibala742@gmail.com",
+    "phone": "09791846158",
+    "password": "$2a$12$A3vE65fdgvzA9iFkNaguEed.8gEeKwO1cfuwTP.nnZtNglLaRYxjK",
+    "role": "user",
+    "isActive": true,
+    "preferences": {
+      "accessibility": {
+        "largeText": false,
+        "highContrast": false,
+        "hapticFeedback": false,
+        "voiceCommands": false,
+        "wheelchairAccessible": false
+      },
+      "language": "en",
+      "notifications": true,
+      "womenOnlyRides": false
+    },
+    "wallet": {
+      "balance": 0,
+      "transactions": []
+    },
+    "emergencyContacts": [],
+    "createdAt": "2025-09-13T17:00:55.345Z",
+    "updatedAt": "2025-09-13T17:02:05.127Z",
+    "wallet.balance": 2000,
+    "wallet.transactions": [
+      {
+        "id": "ddd5eea3-31df-47e9-a6a8-5aa59febd0d0",
+        "type": "credit",
+        "amount": 2000,
+        "description": "Wallet top-up",
+        "timestamp": "2025-09-13T17:02:05.122Z"
+      }
+    ]
+  }
+]
